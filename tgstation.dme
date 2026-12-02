@@ -8464,6 +8464,8 @@
 #include "modular_vcg\modules\areas\code\interiors\city_interiors.dm"
 #include "modular_vcg\modules\areas\code\interiors\oakland.dm"
 #include "modular_vcg\modules\areas\code\interiors\san_fang.dm"
+#include "modular_vcg\modules\better_building\barricades_construction.dm"
+#include "modular_vcg\modules\better_building\right_click_building_component.dm"
 #include "modular_vcg\modules\cargo\code\supply_packs\armor.dm"
 #include "modular_vcg\modules\cargo\code\supply_packs\weapons.dm"
 #include "modular_vcg\modules\chairs\code\chairs.dm"
