@@ -13,7 +13,10 @@
 
 /obj/machinery/power/manufacturing/smelter/industrial/Initialize()
 	. = ..()
-	AddElement(/datum/element/corp_label, "borisstroyprom")
+
+	var/brand_stuff = /datum/brand/boris_stroyprom
+
+	AddElement(/datum/element/corp_label, brand_stuff)
 
 /obj/machinery/power/manufacturing/smelter/industrial/update_overlays()
 	. = ..()
