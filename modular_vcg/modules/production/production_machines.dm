@@ -6,6 +6,11 @@
 
 	brand = "borisstroyprom"
 
+/obj/machinery/power/manufacturing/smelter/industrial/Initialize()
+	. = ..()
+	if(brand) // DARKPACK module - COMPANY_LOGOS - If we don't have a brand, disregard.
+		AddElement(/datum/element/corp_label, GLOB.all_brandnames[brand])
+
 /obj/machinery/power/manufacturing/smelter/industrial/update_overlays()
 	. = ..()
 	. += generate_io_overlays(dir, COLOR_RED_LIGHT) // OUT - stuff in it
