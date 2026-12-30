@@ -8727,6 +8727,7 @@
 #include "modular_vcg\modules\production\_production_machines.dm"
 #include "modular_vcg\modules\production\crusher.dm"
 #include "modular_vcg\modules\production\smelter.dm"
+#include "modular_vcg\modules\production\storage.dm"
 #include "modular_vcg\modules\production\unloader.dm"
 #include "modular_vcg\modules\radios\code\nps_rangers.dm"
 #include "modular_vcg\modules\relays\code\relays.dm"

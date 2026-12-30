@@ -1,6 +1,8 @@
 // machine TO CRUSH
 /obj/machinery/power/manufacturing/crusher/industrial
 	name = "industrial crusher"
+	desc = "You never saw it around... maybe tell someone?"
+	brand = "borisstroyprom"
 
 /obj/machinery/power/manufacturing/smelter/industrial/update_overlays()
 	. = ..()
