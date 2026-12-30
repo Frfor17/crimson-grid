@@ -2,6 +2,9 @@
 /obj/machinery/power/manufacturing/smelter/industrial
 	name = "industrial smelter"
 	desc = "Industrial machine with the big heating elements. Even looking at that, you are feeling the heat... and some gasoline smell..."
+
+	icon_state = "smelter_endrone"
+
 	brand = "borisstroyprom"
 
 /obj/machinery/power/manufacturing/industrial/smelter/industrial/update_overlays()
