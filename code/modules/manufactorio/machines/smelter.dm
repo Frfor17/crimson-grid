@@ -1,7 +1,8 @@
 /obj/machinery/power/manufacturing/smelter
 	name = "manufacturing smelter"
 	desc = "Pretty much incinerates whatever is put into it. Refines ore (not boulders)."
-	icon_state = "smelter"
+	icon_state = "smelter_endrone"// CRIMSONG GRIDD ADD - Production
+	icon = 'modular_vcg/modules/production/icons/industrial_machines.dmi' // CRIMSONG GRIDD ADD - Production
 	circuit = /obj/item/circuitboard/machine/manusmelter
 	/// power used to smelt
 	var/power_cost = 4 KILO WATTS
