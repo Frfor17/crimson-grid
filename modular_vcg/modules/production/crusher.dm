@@ -1,0 +1,8 @@
+// machine TO CRUSH
+/obj/machinery/power/manufacturing/crusher/industrial
+	name = "industrial crusher"
+
+/obj/machinery/power/manufacturing/smelter/update_overlays()
+	. = ..()
+	. += generate_io_overlays(dir, COLOR_RED_LIGHT) // OUT - stuff in it
+	. += generate_io_overlays(REVERSE_DIR(dir), COLOR_VIBRANT_LIME) // IN - to crush
