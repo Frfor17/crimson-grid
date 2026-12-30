@@ -66602,6 +66602,7 @@
 /obj/effect/decal/wallpaper/stone/low{
 	pixel_y = 24
 	},
+/obj/effect/decal/cleanable/concrete_dust,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
@@ -73270,6 +73271,7 @@
 /area/vtm/interior/bianchiBank)
 "pKR" = (
 /obj/item/wrench,
+/obj/machinery/conveyor_switch,
 /turf/open/floor/plating/concrete{
 	color = "#bfbfbf"
 	},
