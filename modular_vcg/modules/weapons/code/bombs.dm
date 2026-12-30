@@ -72,3 +72,8 @@
 	. = ..()
 /obj/item/grenade/c4/pipebomb_ied/fire_act(exposed_temperature, exposed_volume)
 	detonate()//The pipebomb storage has gone up in smoke and blown up the entire factory
+
+// Saint Light Grenade - which creates SAINT LIGHT
+/obj/item/grenade/light_nade
+	name = "improvised explosive"
+	desc = "ITS OVER, DEMONS"
