@@ -26,8 +26,8 @@ GLOBAL_LIST_INIT(all_brandnames, brand_list_by_name())
 
 	our_brand = my_brand
 
-	if(isnull(my_brand))
-		our_brand = /datum/brand
+	// if(isnull(my_brand))
+	// 	our_brand = /datum/brand
 
 	RegisterSignal(target, COMSIG_ATOM_EXAMINE, PROC_REF(on_examine))
 	RegisterSignal(target, COMSIG_ATOM_EXAMINE_MORE, PROC_REF(on_examine_more))
