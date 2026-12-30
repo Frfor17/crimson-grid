@@ -5,6 +5,6 @@
 
 /obj/machinery/power/manufacturing/unloader/industrial/update_overlays()
 	. = ..()
-	. += generate_io_overlays(dir, COLOR_RED_LIGHT) // OUT - stuff in it
+	. += generate_io_overlays(dir, COLOR_BUBBLEGUM_RED) // OUT - stuff in it
 	. += generate_io_overlays(REVERSE_DIR(dir), COLOR_VIBRANT_LIME) // IN - crate
-	. += generate_io_overlays(turn(dir, flip_side ? 90 : -90), COLOR_RED_LIGHT) // OUT -- empty crate
+	. += generate_io_overlays(turn(dir, flip_side ? 90 : -90), COLOR_BUBBLEGUM_RED) // OUT -- empty crate
