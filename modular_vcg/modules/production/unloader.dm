@@ -1,8 +1,8 @@
-/obj/machinery/power/manufacturing/unloader/industrial
+/obj/machinery/power/manufacturing/unloader/industrial/industrial
 	name = "industrial unloader machine"
 	desc = "Big machine with many small manipulators... And the ramp for holding something... You can read ingraved instruction near exit of the machine: Unloads crates (and ore boxes) passed into it, ejecting the empty crate to the side and its contents forwards. Use a multitool to flip the crate output."
 
-/obj/machinery/power/manufacturing/unloader/update_overlays()
+/obj/machinery/power/manufacturing/industrial/unloader/update_overlays()
 	. = ..()
 	. += generate_io_overlays(dir, COLOR_RED_LIGHT) // OUT - stuff in it
 	. += generate_io_overlays(REVERSE_DIR(dir), COLOR_VIBRANT_LIME) // IN - crate

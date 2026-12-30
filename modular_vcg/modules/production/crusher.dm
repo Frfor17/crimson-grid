@@ -1,5 +1,5 @@
 // machine TO CRUSH
-/obj/machinery/power/manufacturing/crusher/industrial
+/obj/machinery/power/manufacturing/industrial/crusher/industrial
 	name = "industrial crusher"
 
 /obj/machinery/power/manufacturing/smelter/industrial/update_overlays()
