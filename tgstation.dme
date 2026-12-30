@@ -6408,6 +6408,8 @@
 #include "code\modules\projectiles\guns\magic\wand.dm"
 #include "code\modules\projectiles\guns\magic\wands\wand_animate.dm"
 #include "code\modules\projectiles\guns\magic\wands\wand_babel.dm"
+#include "modular_vcg\modules\company_logos\code\companies.dm"
+#include "modular_vcg\modules\company_logos\icons\corp_logos.dmi"
 #include "code\modules\projectiles\guns\magic\wands\wand_bald.dm"
 #include "code\modules\projectiles\guns\magic\wands\wand_booze.dm"
 #include "code\modules\projectiles\guns\magic\wands\wand_freeze.dm"
