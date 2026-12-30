@@ -4,7 +4,7 @@
 	logo_icon = 'modular_vcg/modules/company_logos/icons/corp_logos.dmi'
 	slogan = "Working? Dont touch."
 
-	// name_span = "corp_label_pentex"
+	name_span = "corp_label_young_smith"
 
 	render_logo = TRUE
 	company_color = COLOR_TOOL_GREEN
