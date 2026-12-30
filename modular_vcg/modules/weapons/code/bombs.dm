@@ -77,3 +77,5 @@
 /obj/item/grenade/light_nade
 	name = "improvised explosive"
 	desc = "ITS OVER, DEMONS"
+
+/obj/item/grenade/c4/pipebomb_ied/fire_act(exposed_temperature, exposed_volume)
