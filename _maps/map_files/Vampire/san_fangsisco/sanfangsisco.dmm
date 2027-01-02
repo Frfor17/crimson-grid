@@ -74730,6 +74730,12 @@
 	},
 /turf/open/floor/plating/asphalt,
 /area/vtm/outside/fishermanswharf)
+"put" = (
+/obj/effect/turf_decal/delivery,
+/turf/open/floor/plating/concrete{
+	color = "#bfbfbf"
+	},
+/area/vtm/interior/endron_facility/plant)
 "puv" = (
 /obj/effect/mapping_helpers/door/access/giovanni,
 /obj/effect/mapping_helpers/door/lock,
@@ -103302,6 +103308,13 @@
 	},
 /turf/open/floor/city/bacotell,
 /area/vtm/interior/shop/sanfran/fh_otooley)
+"vEZ" = (
+/obj/effect/decal/cleanable/blood/oil,
+/obj/effect/turf_decal/delivery,
+/turf/open/floor/plating/concrete{
+	color = "#bfbfbf"
+	},
+/area/vtm/interior/endron_facility/plant)
 "vFa" = (
 /obj/effect/decal/wallpaper/blue/low,
 /obj/structure/platform/lowwall/market/window,
@@ -214053,11 +214066,11 @@ hqy
 vZu
 vZu
 qgI
-vZu
 qCV
-vZu
+fxV
+qCV
 hwu
-dnK
+vEZ
 stf
 dvN
 dvN
@@ -214311,9 +214324,9 @@ dnK
 vZu
 qCV
 vZu
-fxV
+vZu
 dnK
-hwu
+vZu
 vZu
 stf
 dvN
@@ -214568,9 +214581,9 @@ vZu
 vZu
 xvi
 vZu
-qCV
 vZu
-hwu
+vkD
+vZu
 aMu
 stf
 dvN
@@ -214824,9 +214837,9 @@ iZM
 qLz
 vZu
 qCV
-vZu
 qCV
-vkD
+wVF
+qCV
 hwu
 vZu
 stf
@@ -215080,11 +215093,11 @@ stf
 hqy
 vZu
 vZu
-lDS
 vZu
-gyS
 vZu
-wVF
+vZu
+vZu
+qCV
 vZu
 stf
 dvN
@@ -215337,8 +215350,8 @@ stf
 vZu
 vZu
 vZu
+put
 qCV
-vZu
 qCV
 vZu
 qCV
@@ -215593,10 +215606,10 @@ wYu
 stf
 vZu
 gXp
-dnK
-qCV
+vEZ
+lDS
 mff
-qCV
+gyS
 aeq
 qCV
 stf

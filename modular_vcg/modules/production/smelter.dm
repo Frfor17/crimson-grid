@@ -2,9 +2,8 @@
 /obj/machinery/power/manufacturing/smelter/industrial
 	name = "industrial smelter"
 	desc = "Branded Industrial machine with the big heating elements. Even looking at that, you are feeling the heat... and some gasoline smell..."
-
-	// icon = 'modular_vcg/modules/production/icons/industrial_machines.dmi'
-	// icon_state = "smelter_endrone"
+	icon = 'modular_vcg/modules/production/icons/industrial_machines.dmi'
+	icon_state = "smelter_endrone"
 
 	brand = "endrone"
 
