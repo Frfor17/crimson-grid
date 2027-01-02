@@ -13,7 +13,8 @@
 	. = ..()
 	if(gas_filled)
 		. += span_green("You can see a light near Fuel Symbol looks <b>[capitalize("GREEN")]</b>")
-	. += span_danger("You can see a light near Fuel Symbol looks <b>[capitalize("RED")]</b>")
+	else
+		. += span_danger("You can see a light near Fuel Symbol looks <b>[capitalize("RED")]</b>")
 
 /obj/machinery/power/manufacturing/item_interaction(mob/living/user, obj/item/tool, list/modifiers)
 	if(istype(tool, /obj/item/gas_can))
