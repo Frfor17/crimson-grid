@@ -7,7 +7,7 @@
 
 /obj/machinery/power/manufacturing/lathe/industrial/Initialize(mapload)
 	. = ..()
-	stored_research.add_design_by_id("vamp_door_wood")
+	stored_research.add_design(/datum/design/vamp_door)
 
 /obj/machinery/power/manufacturing/lathe/industrial/update_overlays()
 	. = ..()
