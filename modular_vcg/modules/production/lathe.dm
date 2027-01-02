@@ -4,6 +4,10 @@
 	desc = "You can see some kinda of complex processing unit... Near the control panel you can see the engraved insturction: Lathes the set recipe until it runs out of resources. Only accepts sheets or other kinds of material stacks."
 	brand = "borisstroyprom"
 
+
+/obj/machinery/power/manufacturing/lathe/industrial/Initialize(mapload)
+	. = ..()
+	stored_research = GLOB.autounlock_techwebs[/datum/techweb/autounlocking/autolathe]
 	stored_research.add_design_by_id("vamp_door_wood")
 
 /obj/machinery/power/manufacturing/lathe/industrial/update_overlays()
