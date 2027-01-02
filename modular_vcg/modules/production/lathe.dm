@@ -7,7 +7,6 @@
 
 /obj/machinery/power/manufacturing/lathe/industrial/Initialize(mapload)
 	. = ..()
-	stored_research = GLOB.autounlock_techwebs[/datum/techweb/autounlocking/autolathe]
 	stored_research.add_design_by_id("vamp_door_wood")
 
 /obj/machinery/power/manufacturing/lathe/industrial/update_overlays()
