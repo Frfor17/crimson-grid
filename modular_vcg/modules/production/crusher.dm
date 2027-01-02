@@ -8,5 +8,5 @@
 
 /obj/machinery/power/manufacturing/smelter/industrial/update_overlays()
 	. = ..()
-	. += generate_io_overlays(dir, COLOR_BUBBLEGUM_RED) // OUT - stuff in it
+	. += generate_io_overlays(dir, COLOR_SECURITY_RED) // OUT - stuff in it
 	. += generate_io_overlays(REVERSE_DIR(dir), COLOR_VIBRANT_LIME) // IN - to crush
