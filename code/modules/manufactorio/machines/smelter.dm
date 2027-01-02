@@ -42,7 +42,7 @@
 	if(isnull(ore))
 		return
 	if(isnull(withheld) && surplus() >= power_cost)
-		icon_state="smelter_on_endrone" // CRIMSONG GRIDD ADD - Production
+		icon_state= "smelter_on_endrone" // CRIMSONG GRIDD ADD - Production
 		add_load(power_cost)
 		if(istype(ore))
 			var/obj/item/stack/new_stack = new ore.refined_type(null, min(5, ore.amount), FALSE)
