@@ -8726,6 +8726,7 @@
 #include "modular_vcg\modules\powers\code\discipline\vicissitude\melee.dm"
 #include "modular_vcg\modules\production\_production_machines.dm"
 #include "modular_vcg\modules\production\crusher.dm"
+#include "modular_vcg\modules\production\designs.dm"
 #include "modular_vcg\modules\production\lathe.dm"
 #include "modular_vcg\modules\production\router.dm"
 #include "modular_vcg\modules\production\smelter.dm"
